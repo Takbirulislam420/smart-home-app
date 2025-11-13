@@ -14,6 +14,7 @@ class _SmartHomeAppState extends State<SmartHomeApp> {
   Widget build(BuildContext context) {
     return MaterialApp(
       title: "Modern smart home",
+      debugShowCheckedModeBanner: false,
       theme: ThemeData(
        colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
       ),
